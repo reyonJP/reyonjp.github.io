@@ -1,7 +1,7 @@
 body{
-    margin-top: 100px;
+    margin-top: 90px;
     background-color: rgb(249, 255, 237);
-    font-family: HiraKakuProN-W3,monospace;
+    font-family: 'Noto Sans JP', 'Hiragino Sans', sans-serif;
     color: rgb(63, 48, 0);
 }
 #intro{
@@ -25,9 +25,10 @@ body{
     background-color: white;
 }
 #intro_me p{
+    font-family: 'Zen Maru Gothic', sans-serif;
     text-align: center;
     font-size: 25px;
-    font-weight: 600;
+    font-weight: 700;
 }
 #intro_goal{
     margin: 50px 0px 50px 10px;
@@ -37,8 +38,9 @@ body{
     font-size: 20px;
 }
 #intro_goal_main{
+    font-family: 'Zen Maru Gothic', sans-serif;
     font-size: 45px;
-    font-weight: 600;
+    font-weight: 700;
 }
 #content{
     width: 80%;

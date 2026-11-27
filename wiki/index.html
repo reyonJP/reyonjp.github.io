@@ -11,22 +11,14 @@
       gtag('config', 'G-SR1ZM40WZ5');
     </script>
 <meta charset="utf-8"/>
-<title>れよんサーバー Wiki</title>
+<title>れよんサーバー ゲームWiki</title>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700;900&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet"/>
 <link rel="stylesheet" href="main.css"/>
 <style>
-    .nav-pill.dim{opacity:.55;cursor:default;pointer-events:none;}
-    .hero{margin:32px 56px 0;border-radius:36px;padding:36px 48px;background:linear-gradient(135deg,#EFF7DC 0%,#B8DDA0 100%);box-shadow:0 8px 0 rgba(0,0,0,.04);}
-    .hero-badge{display:inline-block;background:#fff;border-radius:999px;padding:5px 16px;font-weight:800;font-size:12px;color:var(--green-deep);letter-spacing:.14em;font-family:'M PLUS Rounded 1c',sans-serif;margin-bottom:14px;}
-    .hero-title{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:40px;line-height:1.25;letter-spacing:.01em;margin:0;}
-    .hero-sub{font-size:16px;line-height:1.85;color:#2a2a2a;margin-top:14px;}
     .section{padding:44px 56px 0;}
-    .sec-title{display:flex;align-items:baseline;gap:14px;margin-bottom:20px;}
-    .sec-tag{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:800;font-size:12px;color:var(--green-deep);letter-spacing:.18em;}
-    .sec-h{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:26px;margin:0;}
     .sec-count{margin-left:auto;font-size:13px;color:var(--muted);}
     .mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
     .mode-card{background:#fff;border:2px solid var(--line);border-radius:24px;overflow:hidden;text-decoration:none;color:inherit;display:block;transition:box-shadow .15s,transform .1s;}
@@ -38,7 +30,7 @@
     .mode-blurb{font-size:13px;line-height:1.7;color:#3a3a3a;}
     .mode-link{display:inline-flex;align-items:center;gap:5px;font-weight:700;font-size:13px;color:var(--green-deep);margin-top:12px;}
     .mode-placeholder{background:var(--green-pale);border:2px dashed var(--green-soft);border-radius:24px;display:grid;place-items:center;text-align:center;min-height:172px;}
-    .two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;}
+    .two-col{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:start;}
     .panel{background:#fff;border:2px solid var(--line);border-radius:24px;padding:24px 26px;}
     .panel-top{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px;}
     .panel-h{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:20px;margin:0;}
@@ -47,37 +39,25 @@
     .news-row{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:14px;background:var(--green-light);}
     .news-date{font-family:'M PLUS Rounded 1c',sans-serif;font-weight:800;font-size:12px;color:var(--green-deep);min-width:76px;flex-shrink:0;}
     .news-text{font-size:14px;color:#2a2a2a;}
-    .join-btn{display:block;text-align:center;background:var(--green);color:#fff;font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:17px;padding:14px 18px;border-radius:16px;margin-top:14px;box-shadow:0 4px 0 var(--green-deep);text-decoration:none;}
-    .social-row{display:flex;gap:8px;margin-top:10px;}
-    .social-btn{flex:1;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;text-decoration:none;color:var(--ink);}
+    .sns-row{display:flex;gap:10px;margin-top:14px;}
+    .sns-btn{flex:1;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:transform .1s;}
+    .sns-btn:hover{transform:translateY(-2px);}
+    .sns-btn svg{width:28px;height:28px;fill:#fff;}
+    .sns-discord{background:#5865F2;box-shadow:0 4px 0 #3c45a5;}
+    .sns-youtube{background:#FF0000;box-shadow:0 4px 0 #b30000;}
+    .sns-x{background:#000;box-shadow:0 4px 0 #444;}
     @media(max-width:900px){
-  .site-header{padding:12px 20px;} .hero{margin:20px 20px 0;padding:24px 28px;} .hero-title{font-size:28px;}
   .section{padding:32px 20px 0;} .mode-grid{grid-template-columns:repeat(2,1fr);} .two-col{grid-template-columns:1fr;}
-  .site-footer{padding:16px 20px;flex-direction:column;gap:6px;text-align:center;}
 }
     @media(max-width:560px){.mode-grid{grid-template-columns:1fr;}}
   </style>
 </head>
 <body>
 
-<div class="wiki-header" data-brand="/"
-     data-nav='[{"label": "ホーム", "href": "../mypage", "active": true}]'></div>
+<div class="wiki-header"></div>
 <script src="header.js"></script>
 
-<section class="hero">
-  <div class="hero-badge">OFFICIAL WIKI</div>
-  <h1 class="hero-title">自作ゲームで、<br>毎週土曜の夜を遊び尽くす。</h1>
-  <p class="hero-sub">
-    れよんサーバーへようこそ!<br>
-    オリジナルゲームを毎週アップデートして参加型配信を開催しています。
-  </p>
-</section>
-
 <section class="section">
-  <div class="sec-title">
-    <span class="sec-tag">GAME LIST</span>
-    <h2 class="sec-h">遊べるゲーム</h2>
-  </div>
   <div class="mode-grid">
 
     <a class="mode-card" href="ForgeWars">
@@ -162,18 +142,15 @@
         <b>毎週土曜21:00〜</b><br>
         Discordサーバーで参加者募集中。サーバー入室通知なし!
       </p>
-      <a href="https://discord.gg/jj4TwcW" class="join-btn">Discord に参加する</a>
-      <div class="social-row">
-        <a href="https://www.youtube.com/@ReyonGame" class="social-btn">YouTube</a>
-        <a href="https://twitter.com/ReyonoyeR" class="social-btn">X</a>
+      <div class="sns-row">
+        <a href="https://discord.gg/jj4TwcW" class="sns-btn sns-discord" aria-label="Discord に参加する" title="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a>
+        <a href="https://www.youtube.com/@ReyonGame" class="sns-btn sns-youtube" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="https://twitter.com/ReyonoyeR" class="sns-btn sns-x" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
       </div>
     </div>
   </div>
 </section>
 
-<footer class="site-footer">
-  <span>れよんの部屋</span>
-</footer>
 
 </body>
 </html>

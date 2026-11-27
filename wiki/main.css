@@ -1,10 +1,10 @@
-/* れよんサーバー Wiki 共通スタイル（ベース＋クローム）。
+/* れよんサーバー ゲームWiki 共通スタイル（ベース＋クローム）。
    各ページ固有の配色(accent)・コンポーネント(kit-card / role-section / game-grid 等)は
    各 HTML の <style> に残す。ヘッダー等のクロームはこのファイルに統一。 */
 
 :root{
   --green:#7CC93C;--green-deep:#4F9F1F;--green-soft:#C6E4A6;
-  --green-pale:#E9F4D6;--green-light:#F4FAE7;--cream:#FFFDF6;
+  --green-pale:#E9F4D6;--green-light:#F4FAE7;--cream:#F9FFED;
   --ink:#161616;--ink2:#3a3a3a;--muted:#6a6a6a;--line:#e7eddc;
 }
 
@@ -12,22 +12,22 @@
 html{scroll-behavior:smooth;}
 body{font-family:'Noto Sans JP','Hiragino Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;font-size:15px;}
 
-/* ===== ヘッダー（共通クローム） ===== */
-.pixel-logo{width:36px;height:36px;border-radius:6px;overflow:hidden;display:grid;grid-template:repeat(8,1fr)/repeat(8,1fr);flex-shrink:0;}
-.site-header{background:var(--green);padding:14px 36px;display:flex;align-items:center;gap:16px;}
-.brand{display:flex;align-items:center;gap:10px;font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:20px;color:#1a1a1a;text-decoration:none;}
-.topnav{margin-left:auto;display:flex;align-items:center;gap:10px;}
-.nav-pill{background:#fff;border-radius:12px;padding:7px 16px;font-weight:700;font-size:13px;font-family:'Zen Maru Gothic',sans-serif;color:#1a1a1a;text-decoration:none;display:inline-block;}
-.nav-pill.active{background:var(--ink);color:#fff;}
+/* ===== ヘッダー（ホームと共通。見た目は mypage/header.css。header.js が読み込む） ===== */
+/* 固定ヘッダー（高さ 70px）の分だけ本文を下げる */
+body{padding-top:70px;}
+html{scroll-padding-top:86px;}
+/* 上のリセットとフォントをホームのページと同じ状態に戻す */
+header,header *{box-sizing:content-box;}
+header{font-size:16px;line-height:normal;color:#000;}
+header ul{margin:16px 0;padding-left:40px;}
+header ul#pngmenu{padding-left:0;margin-left:10px;}
+header p{margin:16px 0;}
+header #header_title p{margin:0;}
+header #discord_info p{margin:5px 0;}
 
 /* ===== パンくず ===== */
 .breadcrumb{padding:18px 56px 0;font-size:12px;color:var(--muted);font-family:'M PLUS Rounded 1c',sans-serif;font-weight:700;letter-spacing:.06em;}
 .breadcrumb a{color:var(--green-deep);font-weight:800;text-decoration:none;}
 .breadcrumb a:hover{text-decoration:underline;}
+.breadcrumb .crumb-current{color:var(--ink);font-weight:800;}
 
-/* ===== フッター ===== */
-.site-footer{margin-top:48px;padding:18px 56px 22px;background:var(--green);color:#0e2a04;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;}
-
-@media(max-width:600px){
-  .site-header{padding:12px 20px;}
-}
