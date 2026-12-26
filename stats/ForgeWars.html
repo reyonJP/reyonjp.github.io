@@ -575,6 +575,7 @@ const KIT_COLOR = {
   'ネクター':       '#ec7fb6',   // ピンク
   'プラトー':       '#b58955',   // 茶
   'ガーディアン':   '#3fae95',   // 青緑
+  'Mr.モー':        '#b8d84a',   // 黄緑
 };
 // キット専用アイテム（キット → そのキットだけが買えるアイテムの表示名）。
 // ゲームのソース（ForgeWarsManager/Kit/*）の EnchantUpgradeAbility / EnchantUpgradeUltimateAbility / EnchantType.KIT_ONLY が正。
@@ -592,6 +593,7 @@ const KIT_ITEMS = {
   'プラトー':       [UP('キャンプファイア'), UP('レッドギフト'), UP('シエラ')],
   'リジッド':       [UP('ハードクラッシュ'), UP('ロアリング'), UP('アイアングリップ')],
   'スウィフト':     [UP('オーバードライブ'), UP('アクセル'), UP('ネイルチャージ')],
+  'Mr.モー':        [UP('闘牛の突撃'), UP('ミルクバケツ'), UP('超・モー風')],
 };
 const KIT_OF_ITEM = Object.fromEntries(Object.entries(KIT_ITEMS).flatMap(([kit,list])=>list.map(n=>[n,kit])));
 // KIT_COLOR にない（新しく追加された）キット用
