@@ -2,21 +2,19 @@
    main.css の後に読み込む。ページごとの違いは各 HTML の <style> で次の変数を指定する。
      --accent      … 番号・ボタンなどのアクセント色
      --accent-deep … アクセントの濃い色（小さい文字・ボタンの影）
-     --hero-bg     … タイトル部分の背景色
    ページ固有の部品（スコアボード、役割の箱など）も各 HTML の <style> に置く。 */
 
-:root{--accent:var(--green);--accent-deep:var(--green-deep);--hero-bg:var(--green-pale);}
+:root{--accent:var(--green);--accent-deep:var(--green-deep);}
 
 /* ===== タイトル ===== */
-.game-hero{margin:16px 56px 0;border-radius:28px;padding:28px 36px;background:var(--hero-bg);border:1px solid var(--line);position:relative;overflow:hidden;}
-.hero-h1{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:48px;line-height:1.1;margin:0;letter-spacing:.01em;}
-.hero-lede{font-size:17px;font-family:'Zen Maru Gothic',sans-serif;font-weight:700;color:var(--ink2);margin:12px 0 0;}
+.game-hero{margin:16px 56px 0;}
+.hero-h1{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:32px;line-height:1.3;margin:0;width:fit-content;letter-spacing:.06em;}
+.hero-h1::after{content:"";display:block;height:6px;margin-top:4px;border-radius:999px;background:var(--accent);}
 
 /* ===== セクション ===== */
 .page-sec{padding:36px 56px 0;}
 .page-sec.is-last{padding-bottom:48px;}
 .sec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:18px;}
-.sec-num{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:26px;line-height:1.3;color:var(--accent-deep);}
 .sec-h{font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:26px;color:var(--ink);line-height:1.3;margin:0;}
 .sec-rule{flex:1;height:2px;background:var(--line);margin-left:8px;}
 .sec-lead{font-size:14px;color:var(--ink2);margin-bottom:14px;}
@@ -58,7 +56,7 @@
 
 @media(max-width:900px){
   .breadcrumb,.page-sec,.video-sec{padding-left:20px;padding-right:20px;}
-  .game-hero{margin:14px 20px 0;padding:22px 24px;}
-  .hero-h1{font-size:32px;}
+  .game-hero{margin:14px 20px 0;}
+  .hero-h1{font-size:24px;letter-spacing:.02em;}
   .map-grid{grid-template-columns:1fr;}
 }
